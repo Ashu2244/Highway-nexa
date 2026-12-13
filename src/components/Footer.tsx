@@ -8,16 +8,14 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-8 md:grid-cols-4">
           <div className="md:col-span-2">
-            <Link href="/" className="mb-4 inline-block">
-              <span className="relative block h-14 w-[220px] overflow-hidden rounded-md bg-white">
-                <Image
-                  src="/logo.jpg"
-                  alt="Highway Nexa — Highway Consultancy & IT Solutions"
-                  fill
-                  className="object-contain object-left p-1.5"
-                  sizes="220px"
-                />
-              </span>
+            <Link href="/" className="relative mb-4 block h-16 w-[160px]">
+              <Image
+                src="/logo-dark.png"
+                alt="Highway Nexa — Highway Consultancy & IT Solutions"
+                fill
+                className="object-contain object-left"
+                sizes="160px"
+              />
             </Link>
             <p className="mb-4 max-w-md text-sm text-muted">{company.tagline}</p>
             <p className="mb-2 text-sm text-muted/80">

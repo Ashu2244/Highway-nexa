@@ -28,11 +28,11 @@ export const metadata: Metadata = {
     description:
       "Incident Management, road defect surveys, and traffic counts — built for NHAI, TMC, and highway operators.",
     type: "website",
-    images: [{ url: "/logo.jpg", alt: "Highway Nexa" }],
+    images: [{ url: "/logo.png", alt: "Highway Nexa" }],
   },
   icons: {
-    icon: "/logo.jpg",
-    apple: "/logo.jpg",
+    icon: "/logo.png",
+    apple: "/logo.png",
   },
 };
 
