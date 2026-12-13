@@ -1,9 +1,9 @@
-﻿export const company = {
-  name: "Aspizo IT Solutions",
+export const company = {
+  name: "Highway Nexa",
   tagline:
     "AI software + field teams for Indian highways — surveys, cameras, and security.",
-  product: "Aspizo Traffic Analyzer",
-  email: "support@aspizo.com",
+  product: "Highway Nexa Traffic Analyzer",
+  email: "support@highwaynexa.com",
   phone: "+91 XXXXX XXXXX",
   location: "Pan-India",
   useCase: "Highway corridor survey — Rongagorah to Baithalangso (Assam)",
@@ -59,14 +59,14 @@ export const products = [
   },
   {
     id: "vision",
-    name: "Aspizo Vision",
+    name: "Highway Nexa Vision",
     subtitle: "AI Road Defect Survey Reports",
     href: "/vision",
     tagline: "Dashcam surveys → NHAI-ready defect reports.",
     description:
       "Turn highway dashcam videos into a single NHAI-format Excel report with defect photos, chainage, and video links — faster than manual logging.",
     image: "/hero-road-vision.png",
-    cta: "Explore Aspizo Vision",
+    cta: "Explore Highway Nexa Vision",
     highlights: [
       "NHAI-style Excel",
       "Chainage km+mmm",
@@ -76,17 +76,17 @@ export const products = [
   },
   {
     id: "traffic-analyzer",
-    name: "Aspizo Traffic Analyzer",
+    name: "Highway Nexa Traffic Analyzer",
     subtitle: "Automated ATCC from DVR Video",
     href: "/traffic-analyzer",
-    tagline: "DVR / CCTV → Aspizo-ready vehicle count CSV.",
+    tagline: "DVR / CCTV → Highway Nexa-ready vehicle count CSV.",
     description:
       "Detect, classify, and count vehicles across 14 IRC classes from highway DVR footage — with live ATCC preview and dual-lane support.",
     image: "/hero-highway-analyzer.png",
     cta: "Explore Traffic Analyzer",
     highlights: [
       "14 Vehicle Classes",
-      "Aspizo CSV",
+      "Highway Nexa CSV",
       "Live ATCC Preview",
       "DVR Ready",
     ],
@@ -109,7 +109,7 @@ export const product = {
 export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/highway-incident-management", label: "Incident Mgmt" },
-  { href: "/vision", label: "Aspizo Vision" },
+  { href: "/vision", label: "Nexa Vision" },
   { href: "/traffic-analyzer", label: "Traffic Analyzer" },
   { href: "/download", label: "Download" },
   { href: "/about", label: "About" },
@@ -249,7 +249,7 @@ export const visionHowItWorks = [
     step: 2,
     title: "AI detection",
     description:
-      "Aspizo Vision extracts frames, runs multi-model defect detection, filters noise, and attaches location/chainage.",
+      "Highway Nexa Vision extracts frames, runs multi-model defect detection, filters noise, and attaches location/chainage.",
   },
   {
     step: 3,
@@ -299,7 +299,7 @@ export const visionFaqs = [
   {
     question: "Does this count vehicles?",
     answer:
-      "No. Vehicle counting is Aspizo Traffic Analyzer. Aspizo Vision finds road defects from dashcam survey videos.",
+      "No. Vehicle counting is Highway Nexa Traffic Analyzer. Highway Nexa Vision finds road defects from dashcam survey videos.",
   },
   {
     question: "What inputs are needed?",
@@ -330,7 +330,7 @@ export const visionFaqs = [
 
 export const stats = [
   "14 Vehicle Classes",
-  "Aspizo CSV",
+  "Highway Nexa CSV",
   "Live ATCC Preview",
   "DVR Ready",
 ];
@@ -351,7 +351,7 @@ export const benefits = [
   {
     title: "Export Ready CSV",
     description:
-      "One-click export matching Aspizo survey formats — date, time, lane, direction, class, speed, axles, spacing.",
+      "One-click export matching Highway Nexa Survey formats — date, time, lane, direction, class, speed, axles, spacing.",
     icon: "FileSpreadsheet" as const,
   },
 ];
@@ -373,7 +373,7 @@ export const howItWorks = [
     step: 3,
     title: "Export CSV",
     description:
-      "Download Aspizo-compatible CSV ready for your survey workflow. Stop anytime — partial counts are saved.",
+      "Download Highway Nexa-compatible CSV ready for your survey workflow. Stop anytime — partial counts are saved.",
   },
 ];
 
@@ -385,7 +385,7 @@ export const features = [
     icon: "Scan" as const,
   },
   {
-    title: "Aspizo CSV Export",
+    title: "Highway Nexa CSV Export",
     description:
       "One-click export matching professional survey formats.",
     icon: "Download" as const,
@@ -454,12 +454,12 @@ export const faqs = [
   {
     question: "Do I need internet?",
     answer:
-      "No — Aspizo Traffic Analyzer runs fully offline after download. All processing happens on your Windows PC.",
+      "No — Highway Nexa Traffic Analyzer runs fully offline after download. All processing happens on your Windows PC.",
   },
   {
-    question: "Does it replace Aspizo?",
+    question: "Does it replace existing survey software?",
     answer:
-      "No — it automates video analysis and produces CSV compatible with Aspizo workflows. You still use Aspizo for reporting and analysis.",
+      "No — it automates video analysis and produces CSV compatible with Highway Nexa workflows. You still use Highway Nexa for reporting and analysis.",
   },
   {
     question: "Night videos?",
@@ -469,7 +469,7 @@ export const faqs = [
   {
     question: "Can I train the AI on my site?",
     answer:
-      "Yes — review misclassified vehicles in the queue and retrain the custom Aspizo classifier. GPU training supported via included Colab notebook.",
+      "Yes — review misclassified vehicles in the queue and retrain the custom Highway Nexa classifier. GPU training supported via included Colab notebook.",
   },
   {
     question: "GPU required?",
@@ -500,17 +500,17 @@ export const downloadIncludes = [
 ];
 
 export const installSteps = [
-  "Download Aspizo-Traffic-Analyzer-Setup-3.4.26.exe from this page",
+  "Download the Highway Nexa Traffic Analyzer installer from this page",
   "Run the Setup and follow the installer prompts",
-  "Open Aspizo Traffic Analyzer from the Desktop / Start Menu shortcut (no .bat or CMD)",
-  "Create a survey → Copy videos into Aspizo → Run Auto Detect → Export CSV",
+  "Open Highway Nexa Traffic Analyzer from the Desktop / Start Menu shortcut (no .bat or CMD)",
+  "Create a survey → Copy videos into Highway Nexa → Run Auto Detect → Export CSV",
 ];
 
 export const docsSections = [
   {
     title: "Installation",
     content:
-      "Download Aspizo-Traffic-Analyzer-Setup-3.4.26.exe from the Download page and run the installer. Open the Desktop shortcut — the app UI opens immediately; first-run engine setup runs in the background (may take several minutes online). No ZIP extract, no START-ASPIZO.bat, no CMD windows for clients.",
+      "Download the Highway Nexa Traffic Analyzer installer from the Download page and run it. Open the Desktop shortcut — the app UI opens immediately; first-run engine setup runs in the background (may take several minutes online). No ZIP extract, no batch files, no CMD windows for clients.",
   },
   {
     title: "First Survey Setup",
@@ -530,7 +530,7 @@ export const docsSections = [
   {
     title: "CSV Export",
     content:
-      "After processing (or stopping mid-run), export CSV with all detected vehicles. Fields include Date, Time, Lane, Direction, Vehicle Class, Speed (km/h), Axles, and Spacing (m). Compatible with Aspizo workflow.",
+      "After processing (or stopping mid-run), export CSV with all detected vehicles. Fields include Date, Time, Lane, Direction, Vehicle Class, Speed (km/h), Axles, and Spacing (m). Compatible with Highway Nexa workflow.",
   },
   {
     title: "Troubleshooting",

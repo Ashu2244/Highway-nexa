@@ -1,12 +1,12 @@
-# Aspizo IT Solutions — Marketing Website
+# Highway Nexa — Marketing Website
 
-Professional multi-product website for Aspizo IT Solutions.
+Professional multi-product website for **Highway Nexa**.
 
 ## Products
 
 - **Highway Incident Management** — AID & camera management (`/highway-incident-management`)
-- **Aspizo Vision** — Road defect survey reports (`/vision`)
-- **Aspizo Traffic Analyzer** — ATCC from DVR video (`/traffic-analyzer`)
+- **Highway Nexa Vision** — Road defect survey reports (`/vision`)
+- **Highway Nexa Traffic Analyzer** — ATCC from DVR video (`/traffic-analyzer`)
 
 ## Pages
 
@@ -42,16 +42,10 @@ Output folder: `out/`
 | Build output directory | `out` |
 | Node version | 20 |
 
-## Desktop app download (GitHub Releases)
+## Upload Desktop App ZIP / Installer
 
-The Setup EXE (~162 MB) is hosted on GitHub Releases — not in `public/downloads/`
-(GitHub file size limit is 100 MB for repo files).
-
-1. Create release tag `v3.3.0` on this repo
-2. Upload `Aspizo-Traffic-Analyzer-Setup-3.3.0.exe` as a release asset
-3. Keep `product.downloadUrl` in `src/lib/data.ts` pointing at:
-   `https://github.com/Ashu2244/Aspizo-website/releases/download/v3.3.0/Aspizo-Traffic-Analyzer-Setup-3.3.0.exe`
-
+1. Place release installer on GitHub Releases
+2. Update `downloadUrl`, `fileName`, SHA256, and version in `src/lib/data.ts`
 
 ## Tech Stack
 

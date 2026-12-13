@@ -26,12 +26,12 @@ const detailedFeatures = [
     ],
   },
   {
-    title: "Aspizo Survey Output",
+    title: "Highway Nexa Survey Output",
     icon: FileSpreadsheet,
     items: [
-      "14 IRC vehicle classes (full Aspizo taxonomy)",
+      "14 IRC vehicle classes (full Highway Nexa taxonomy)",
       "Auto-filled: Date, Time, Lane, Direction, Class, Speed, Axles, Spacing",
-      "Export to CSV/Excel compatible with Aspizo workflow",
+      "Export to CSV/Excel compatible with Highway Nexa workflow",
       "Stop mid-run and still save partial CSV",
     ],
   },
@@ -50,7 +50,7 @@ const detailedFeatures = [
     icon: Brain,
     items: [
       "Review queue for misclassified crops",
-      "Train custom Aspizo classifier from labeled images",
+      "Train custom Highway Nexa classifier from labeled images",
       "CSV-assisted label extraction from existing reports",
       "GPU training support (Colab notebook included)",
     ],
@@ -63,7 +63,7 @@ export default function FeaturesPage() {
       <section className="border-b border-border bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-            Aspizo Traffic Analyzer
+            Highway Nexa Traffic Analyzer
           </p>
           <h1 className="mb-4 text-4xl font-bold text-foreground sm:text-5xl">
             Features
@@ -88,7 +88,7 @@ export default function FeaturesPage() {
               </div>
               <ul className="space-y-3 text-sm text-muted">
                 <li>Watch hours of DVR footage frame by frame</li>
-                <li>Click each vehicle manually in Aspizo</li>
+                <li>Click each vehicle manually in Highway Nexa</li>
                 <li>High operator fatigue and inconsistent counts</li>
                 <li>Days of data entry per survey corridor</li>
                 <li>Difficult to validate or replay counts</li>
@@ -97,13 +97,13 @@ export default function FeaturesPage() {
             <div className="border border-emerald-900/50 bg-emerald-950/30 p-6">
               <div className="mb-4 flex items-center gap-2 text-emerald-400">
                 <Check className="h-5 w-5" />
-                <h3 className="text-lg font-semibold">With Aspizo Analyzer</h3>
+                <h3 className="text-lg font-semibold">With Highway Nexa Analyzer</h3>
               </div>
               <ul className="space-y-3 text-sm text-muted">
                 <li>Load video folder and run Auto Detect</li>
                 <li>AI tracks and classifies every vehicle automatically</li>
                 <li>Live ATCC preview with count line overlay</li>
-                <li>Export ready-to-use Aspizo CSV in minutes</li>
+                <li>Export ready-to-use Highway Nexa CSV in minutes</li>
                 <li>Stop anytime — partial counts preserved</li>
               </ul>
             </div>

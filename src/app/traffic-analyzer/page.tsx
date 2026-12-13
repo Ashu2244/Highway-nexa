@@ -23,7 +23,7 @@ export default function TrafficAnalyzerPage() {
       <section className="relative min-h-[92vh] overflow-hidden">
         <Image
           src="/hero-highway-analyzer.png"
-          alt="Dual-direction highway with CCTV cameras and Aspizo Traffic Analyzer generating survey reports"
+          alt="Dual-direction highway with CCTV cameras and Highway Nexa Traffic Analyzer generating survey reports"
           fill
           priority
           className="object-cover object-center"
@@ -34,14 +34,14 @@ export default function TrafficAnalyzerPage() {
 
         <div className="relative mx-auto flex min-h-[92vh] max-w-7xl flex-col justify-center px-4 py-24 sm:px-6 lg:px-8">
           <p className="animate-fade-up mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-            Aspizo Traffic Analyzer · Product
+            Highway Nexa Traffic Analyzer · Product
           </p>
           <h1 className="animate-fade-up-delay mb-5 max-w-3xl text-4xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
             Automated Traffic Surveys from DVR Video
           </h1>
           <p className="animate-fade-up-delay-2 mb-10 max-w-xl text-lg text-muted sm:text-xl">
-            Dual-lane highway cameras feed Aspizo Traffic Analyzer — AI counts
-            vehicles and exports Aspizo-ready CSV reports.
+            Dual-lane highway cameras feed Highway Nexa Traffic Analyzer — AI counts
+            vehicles and exports Highway Nexa-ready CSV reports.
           </p>
           <div className="animate-fade-up-delay-2 flex flex-col gap-4 sm:flex-row">
             <Link
@@ -84,7 +84,7 @@ export default function TrafficAnalyzerPage() {
             </h2>
             <p className="mx-auto max-w-2xl text-muted">
               Replace hours of manual video review with automated detection and
-              Aspizo-compatible export.
+              Highway Nexa-compatible export.
             </p>
           </div>
           <div className="grid gap-8 md:grid-cols-3">
@@ -194,7 +194,7 @@ export default function TrafficAnalyzerPage() {
               <p className="mb-6 leading-relaxed text-muted">
                 Built from real highway ATCC surveys across India. Operators
                 load Uni+ DVR footage from corridor cameras on both directions,
-                run Auto Detect, and export CSV reports matching Aspizo formats.
+                run Auto Detect, and export CSV reports matching Highway Nexa formats.
               </p>
               <Link
                 href="/docs"
@@ -217,7 +217,7 @@ export default function TrafficAnalyzerPage() {
           <p className="mt-8 text-center text-sm text-muted">
             Looking for road defect reports instead?{" "}
             <Link href="/vision" className="text-accent hover:underline">
-              See Aspizo Vision
+              See Highway Nexa Vision
             </Link>
           </p>
         </div>

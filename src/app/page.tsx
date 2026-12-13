@@ -22,7 +22,7 @@ const compareRows = [
     job: "Output",
     incident: "TMC alerts + evidence + incident log",
     vision: "NHAI-style Excel + photos",
-    traffic: "Aspizo-compatible CSV",
+    traffic: "Highway Nexa-compatible CSV",
   },
   {
     job: "Best for",
@@ -38,7 +38,7 @@ export default function HomePage() {
       <section className="relative min-h-[88vh] overflow-hidden">
         <Image
           src="/hero-highway-incident.png"
-          alt="Aspizo IT Solutions — AI for Indian highways"
+          alt="Highway Nexa — AI for Indian highways"
           fill
           priority
           className="object-cover object-center"
@@ -70,7 +70,7 @@ export default function HomePage() {
                     : "inline-flex items-center gap-2 rounded-md border border-border bg-surface/60 px-5 py-3 text-sm font-semibold text-foreground backdrop-blur-sm transition-colors hover:bg-surface"
                 }
               >
-                {p.name.replace("Aspizo ", "").replace("Highway ", "")}
+                {p.name.replace("Highway Nexa ", "").replace("Highway ", "")}
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             ))}
@@ -149,7 +149,7 @@ export default function HomePage() {
                 We work on the highway, not just behind a desk
               </h2>
               <p className="text-muted">
-                {company.experienceNote} Aspizo delivers both AI software and
+                {company.experienceNote} Highway Nexa delivers both AI software and
                 on-ground teams for surveys, camera installation, and security.
               </p>
             </div>
@@ -197,7 +197,7 @@ export default function HomePage() {
                     Incident Mgmt
                   </th>
                   <th className="px-3 py-3 font-semibold text-foreground">
-                    Aspizo Vision
+                    Nexa Vision
                   </th>
                   <th className="px-3 py-3 font-semibold text-foreground">
                     Traffic Analyzer
@@ -235,7 +235,7 @@ export default function HomePage() {
             className="inline-flex items-center gap-2 rounded-md border border-border px-6 py-3 font-semibold text-foreground transition-colors hover:bg-surface"
           >
             <Mail className="h-4 w-4 text-accent" />
-            Talk to Aspizo
+            Talk to Highway Nexa
           </Link>
         </div>
       </section>

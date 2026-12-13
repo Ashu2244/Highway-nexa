@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 
-// Google Apps Script web app URL (Aspizo-Admin/Code.gs deployment).
+// Google Apps Script web app URL (HighwayNexa-Admin/Code.gs deployment).
 const METRICS_URL =
   "https://script.google.com/macros/s/AKfycbz1Oq5zq09HyCTubxpWiEmcJ0Qv0NjTPoj-CGSz7nWNOl-iYIYcl44E5XbxCD0gxlE6/exec";
 
@@ -51,7 +51,7 @@ export default function AdminDashboard() {
       const data: Stats = await res.json();
       if (!data.ok) throw new Error(data.error === "unauthorized" ? "Galat password" : data.error || "Error");
       setStats(data);
-      sessionStorage.setItem("aspizo-admin", JSON.stringify({ url: endpoint, key }));
+      sessionStorage.setItem("HighwayNexa-Admin", JSON.stringify({ url: endpoint, key }));
     } catch (err) {
       setStats(null);
       setError(err instanceof Error ? err.message : String(err));
@@ -62,7 +62,7 @@ export default function AdminDashboard() {
 
   useEffect(() => {
     try {
-      const saved = JSON.parse(sessionStorage.getItem("aspizo-admin") || "null");
+      const saved = JSON.parse(sessionStorage.getItem("HighwayNexa-Admin") || "null");
       if (saved?.key) {
         const endpoint = METRICS_URL || saved.url || "";
         setUrl(endpoint);
@@ -150,7 +150,7 @@ export default function AdminDashboard() {
   return (
     <div className="mx-auto max-w-7xl space-y-10 px-4 py-12 sm:px-6 lg:px-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-3xl font-bold text-foreground">Aspizo Traffic Analyzer — Metrics</h1>
+        <h1 className="text-3xl font-bold text-foreground">Highway Nexa Traffic Analyzer — Metrics</h1>
         <div className="flex items-center gap-3 text-sm text-muted">
           Updated {fmtDate(stats.generated)}
           <button onClick={() => load(url, password)} className="border border-border px-3 py-1 text-foreground">
@@ -158,7 +158,7 @@ export default function AdminDashboard() {
           </button>
           <button
             onClick={() => {
-              sessionStorage.removeItem("aspizo-admin");
+              sessionStorage.removeItem("HighwayNexa-Admin");
               setStats(null);
               setPassword("");
             }}

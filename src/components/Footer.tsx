@@ -8,8 +8,8 @@ export default function Footer() {
         <div className="grid gap-8 md:grid-cols-4">
           <div className="md:col-span-2">
             <div className="mb-4 flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-md border border-accent/40 bg-surface-raised text-sm font-bold text-accent">
-                A
+              <div className="flex h-9 w-9 items-center justify-center rounded-md border border-accent/40 bg-surface-raised text-xs font-bold text-accent">
+                HN
               </div>
               <span className="text-lg font-bold text-foreground">
                 {company.name}

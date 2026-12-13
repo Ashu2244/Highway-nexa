@@ -20,7 +20,7 @@ const roadmap = [
   {
     title: "Client Self-Serve Portal",
     description:
-      "Aspizo Vision portal for clients to upload dashcam surveys and track NHAI report delivery.",
+      "Highway Nexa Vision portal for clients to upload dashcam surveys and track NHAI report delivery.",
     icon: Cloud,
   },
 ];
@@ -31,7 +31,7 @@ export default function AboutPage() {
       <section className="border-b border-border bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-            Aspizo IT Solutions
+            Highway Nexa
           </p>
           <h1 className="mb-4 text-4xl font-bold text-foreground sm:text-5xl">
             About {company.name}
@@ -62,9 +62,9 @@ export default function AboutPage() {
               Highway Incident Management
             </strong>{" "}
             (300-camera AID over existing IP feeds) to{" "}
-            <strong className="text-foreground">Aspizo Vision</strong> (dashcam
+            <strong className="text-foreground">Highway Nexa Vision</strong> (dashcam
             road defect reports) and{" "}
-            <strong className="text-foreground">Aspizo Traffic Analyzer</strong>{" "}
+            <strong className="text-foreground">Highway Nexa Traffic Analyzer</strong>{" "}
             (automated vehicle counts from DVR video).
           </p>
           <p className="mb-6 leading-relaxed text-muted">

@@ -11,7 +11,7 @@ export default function VehicleClassTable() {
                 #
               </th>
               <th className="px-4 py-3 text-left font-semibold text-foreground">
-                Vehicle Class (IRC / Aspizo)
+                Vehicle Class (IRC / Highway Nexa)
               </th>
             </tr>
           </thead>

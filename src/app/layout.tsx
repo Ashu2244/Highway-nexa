@@ -11,20 +11,20 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Aspizo IT Solutions | Highway Incident Management, Vision & Traffic Analyzer",
+  title: "Highway Nexa | Highway Incident Management, Vision & Traffic Analyzer",
   description:
-    "Aspizo IT Solutions — AI for Indian highways. Highway Incident Management (300-camera AID & TMC), Aspizo Vision (road defects → NHAI Excel), Traffic Analyzer (DVR vehicle counts → Aspizo CSV).",
+    "Highway Nexa — AI for Indian highways. Highway Incident Management (300-camera AID & TMC), Highway Nexa Vision (road defects → NHAI Excel), Traffic Analyzer (DVR vehicle counts → Highway Nexa CSV).",
   keywords: [
     "highway incident detection",
     "automatic incident detection AID",
     "TMC control room",
     "RTSP ONVIF camera management",
-    "Aspizo Vision",
+    "Highway Nexa Vision",
     "traffic survey software India",
-    "Aspizo CSV",
+    "Highway Nexa CSV",
   ],
   openGraph: {
-    title: "Aspizo IT Solutions | AI for Indian Highways",
+    title: "Highway Nexa | AI for Indian Highways",
     description:
       "Incident Management, road defect surveys, and traffic counts — built for NHAI, TMC, and highway operators.",
     type: "website",

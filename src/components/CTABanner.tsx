@@ -9,7 +9,7 @@ export default function CTABanner() {
           Ready to modernize your highway operations?
         </h2>
         <p className="mx-auto mb-8 max-w-2xl text-muted">
-          Request a Highway Incident Management demo, Aspizo Vision survey
+          Request a Highway Incident Management demo, Highway Nexa Vision survey
           walkthrough, or download Traffic Analyzer for Windows.
         </p>
         <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -18,7 +18,7 @@ export default function CTABanner() {
             className="inline-flex items-center gap-2 rounded-md bg-accent px-6 py-3 font-semibold text-background transition-colors hover:bg-accent-hover"
           >
             <Mail className="h-4 w-4" />
-            Contact Aspizo
+            Contact Highway Nexa
             <ArrowRight className="h-4 w-4" />
           </Link>
           <Link

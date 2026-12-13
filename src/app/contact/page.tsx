@@ -17,13 +17,13 @@ export default function ContactPage() {
       <section className="border-b border-border bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-            Aspizo IT Solutions
+            Highway Nexa
           </p>
           <h1 className="mb-4 text-4xl font-bold text-foreground sm:text-5xl">
             Contact
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-muted">
-            Request a demo for Highway Incident Management or Aspizo Vision, or
+            Request a demo for Highway Incident Management or Highway Nexa Vision, or
             get support for Traffic Analyzer.
           </p>
         </div>
@@ -124,7 +124,7 @@ export default function ContactPage() {
                       <option value="camera-install">Camera Installation</option>
                       <option value="security">Highway Security</option>
                       <option value="incident-mgmt">Highway Incident Management</option>
-                      <option value="vision">Aspizo Vision</option>
+                      <option value="vision">Highway Nexa Vision</option>
                       <option value="traffic">Traffic Analyzer</option>
                       <option value="enterprise">Enterprise License</option>
                       <option value="support">Technical Support</option>

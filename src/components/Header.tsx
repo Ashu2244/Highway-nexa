@@ -17,15 +17,15 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2.5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-md border border-accent/40 bg-surface-raised text-sm font-bold text-accent">
-            A
+          <div className="flex h-9 w-9 items-center justify-center rounded-md border border-accent/40 bg-surface-raised text-xs font-bold text-accent">
+            HN
           </div>
           <div className="leading-tight">
             <span className="block text-sm font-bold tracking-wide text-foreground sm:text-base">
-              Aspizo
+              Highway Nexa
             </span>
             <span className="hidden text-[11px] uppercase tracking-[0.12em] text-muted sm:block">
-              IT Solutions
+              Highway AI Solutions
             </span>
           </div>
         </Link>

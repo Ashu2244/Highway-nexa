@@ -17,7 +17,7 @@ export default function VisionPage() {
       <section className="relative min-h-[85vh] overflow-hidden">
         <Image
           src="/hero-road-vision.png"
-          alt="Highway dashcam defect survey with Aspizo Vision Excel report"
+          alt="Highway dashcam defect survey with Highway Nexa Vision Excel report"
           fill
           priority
           className="object-cover object-center"
@@ -28,7 +28,7 @@ export default function VisionPage() {
 
         <div className="relative mx-auto flex min-h-[85vh] max-w-7xl flex-col justify-center px-4 py-24 sm:px-6 lg:px-8">
           <p className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-            Aspizo Vision · AI Road Defect Survey Reports
+            Highway Nexa Vision · AI Road Defect Survey Reports
           </p>
           <h1 className="mb-5 max-w-3xl text-4xl font-bold leading-[1.1] text-foreground sm:text-5xl lg:text-6xl">
             Dashcam surveys → NHAI-ready defect reports
@@ -75,7 +75,7 @@ export default function VisionPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-12 text-center">
             <h2 className="mb-4 text-3xl font-bold text-foreground">
-              Why teams use Aspizo Vision
+              Why teams use Highway Nexa Vision
             </h2>
           </div>
           <div className="grid gap-8 md:grid-cols-3">
@@ -115,7 +115,7 @@ export default function VisionPage() {
           </div>
           <div className="mt-12 border border-border bg-surface-raised px-6 py-5 text-center">
             <code className="text-sm text-muted">
-              [Dashcam + KML] → [Aspizo Vision] → Defect Detect + Chainage →
+              [Dashcam + KML] → [Highway Nexa Vision] → Defect Detect + Chainage →
               [NHAI Excel + Photos]
             </code>
           </div>
@@ -155,7 +155,7 @@ export default function VisionPage() {
           <p className="mt-8 text-center text-sm text-muted">
             Need vehicle counting from DVR?{" "}
             <Link href="/traffic-analyzer" className="text-accent hover:underline">
-              See Aspizo Traffic Analyzer
+              See Highway Nexa Traffic Analyzer
             </Link>
           </p>
         </div>
