@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "cf:deploy": "npx --yes wrangler@4 deploy"
+    "lint": "eslint"
   },
   "dependencies": {
     "lucide-react": "^1.33.0",
