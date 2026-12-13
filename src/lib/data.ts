@@ -1,7 +1,6 @@
 export const company = {
   name: "Highway Nexa",
-  tagline:
-    "AI software + field teams for Indian highways — surveys, cameras, and security.",
+  tagline: "Highway Consultancy & IT Solutions",
   product: "Nexa Count",
   email: "support@highwaynexa.com",
   phone: "+91 XXXXX XXXXX",

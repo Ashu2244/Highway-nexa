@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { company, navLinks } from "@/lib/data";
 
@@ -7,17 +8,20 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-8 md:grid-cols-4">
           <div className="md:col-span-2">
-            <div className="mb-4 flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-md border border-accent/40 bg-surface-raised text-xs font-bold text-accent">
-                HN
-              </div>
-              <span className="text-lg font-bold text-foreground">
-                {company.name}
+            <Link href="/" className="mb-4 inline-block">
+              <span className="relative block h-14 w-[220px] overflow-hidden rounded-md bg-white">
+                <Image
+                  src="/logo.jpg"
+                  alt="Highway Nexa — Highway Consultancy & IT Solutions"
+                  fill
+                  className="object-contain object-left p-1.5"
+                  sizes="220px"
+                />
               </span>
-            </div>
+            </Link>
             <p className="mb-4 max-w-md text-sm text-muted">{company.tagline}</p>
             <p className="mb-2 text-sm text-muted/80">
-            Field surveys · Camera install · Security · Pan-India
+              Field surveys · Camera install · Security · Pan-India
             </p>
             <p className="text-sm text-muted/80">
               {company.location} · {company.email}
@@ -58,7 +62,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 border-t border-border pt-6 text-center text-sm text-muted/60">
-          © 2025 {company.name}. All rights reserved.
+          © {new Date().getFullYear()} {company.name}. All rights reserved.
         </div>
       </div>
     </footer>
