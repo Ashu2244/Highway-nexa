@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "cf:deploy": "npx --yes wrangler@4 pages deploy out --project-name=highway-nexa --commit-dirty=true"
   },
   "dependencies": {
     "lucide-react": "^1.33.0",
