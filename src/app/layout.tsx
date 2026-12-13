@@ -11,15 +11,15 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Highway Nexa | Highway Incident Management, Vision & Traffic Analyzer",
+  title: "Highway Nexa | Highway Incident Management, Nexa Inspect & Nexa Count",
   description:
-    "Highway Nexa — AI for Indian highways. Highway Incident Management (300-camera AID & TMC), Highway Nexa Vision (road defects → NHAI Excel), Traffic Analyzer (DVR vehicle counts → Highway Nexa CSV).",
+    "Highway Nexa — AI for Indian highways. Highway Incident Management (300-camera AID & TMC), Nexa Inspect (road defects → NHAI Excel), Nexa Count (DVR vehicle counts → Highway Nexa CSV).",
   keywords: [
     "highway incident detection",
     "automatic incident detection AID",
     "TMC control room",
     "RTSP ONVIF camera management",
-    "Highway Nexa Vision",
+    "Nexa Inspect",
     "traffic survey software India",
     "Highway Nexa CSV",
   ],

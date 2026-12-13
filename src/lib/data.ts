@@ -2,7 +2,7 @@ export const company = {
   name: "Highway Nexa",
   tagline:
     "AI software + field teams for Indian highways — surveys, cameras, and security.",
-  product: "Highway Nexa Traffic Analyzer",
+  product: "Nexa Count",
   email: "support@highwaynexa.com",
   phone: "+91 XXXXX XXXXX",
   location: "Pan-India",
@@ -59,14 +59,14 @@ export const products = [
   },
   {
     id: "vision",
-    name: "Highway Nexa Vision",
+    name: "Nexa Inspect",
     subtitle: "AI Road Defect Survey Reports",
     href: "/vision",
     tagline: "Dashcam surveys → NHAI-ready defect reports.",
     description:
       "Turn highway dashcam videos into a single NHAI-format Excel report with defect photos, chainage, and video links — faster than manual logging.",
     image: "/hero-road-vision.png",
-    cta: "Explore Highway Nexa Vision",
+    cta: "Explore Nexa Inspect",
     highlights: [
       "NHAI-style Excel",
       "Chainage km+mmm",
@@ -76,14 +76,14 @@ export const products = [
   },
   {
     id: "traffic-analyzer",
-    name: "Highway Nexa Traffic Analyzer",
+    name: "Nexa Count",
     subtitle: "Automated ATCC from DVR Video",
     href: "/traffic-analyzer",
     tagline: "DVR / CCTV → Highway Nexa-ready vehicle count CSV.",
     description:
       "Detect, classify, and count vehicles across 14 IRC classes from highway DVR footage — with live ATCC preview and dual-lane support.",
     image: "/hero-highway-analyzer.png",
-    cta: "Explore Traffic Analyzer",
+    cta: "Explore Nexa Count",
     highlights: [
       "14 Vehicle Classes",
       "Highway Nexa CSV",
@@ -109,8 +109,8 @@ export const product = {
 export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/highway-incident-management", label: "Incident Mgmt" },
-  { href: "/vision", label: "Nexa Vision" },
-  { href: "/traffic-analyzer", label: "Traffic Analyzer" },
+  { href: "/vision", label: "Nexa Inspect" },
+  { href: "/traffic-analyzer", label: "Nexa Count" },
   { href: "/download", label: "Download" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
@@ -249,7 +249,7 @@ export const visionHowItWorks = [
     step: 2,
     title: "AI detection",
     description:
-      "Highway Nexa Vision extracts frames, runs multi-model defect detection, filters noise, and attaches location/chainage.",
+      "Nexa Inspect extracts frames, runs multi-model defect detection, filters noise, and attaches location/chainage.",
   },
   {
     step: 3,
@@ -299,7 +299,7 @@ export const visionFaqs = [
   {
     question: "Does this count vehicles?",
     answer:
-      "No. Vehicle counting is Highway Nexa Traffic Analyzer. Highway Nexa Vision finds road defects from dashcam survey videos.",
+      "No. Vehicle counting is Nexa Count. Nexa Inspect finds road defects from dashcam survey videos.",
   },
   {
     question: "What inputs are needed?",
@@ -454,7 +454,7 @@ export const faqs = [
   {
     question: "Do I need internet?",
     answer:
-      "No — Highway Nexa Traffic Analyzer runs fully offline after download. All processing happens on your Windows PC.",
+      "No — Nexa Count runs fully offline after download. All processing happens on your Windows PC.",
   },
   {
     question: "Does it replace existing survey software?",
@@ -500,9 +500,9 @@ export const downloadIncludes = [
 ];
 
 export const installSteps = [
-  "Download the Highway Nexa Traffic Analyzer installer from this page",
+  "Download the Nexa Count installer from this page",
   "Run the Setup and follow the installer prompts",
-  "Open Highway Nexa Traffic Analyzer from the Desktop / Start Menu shortcut (no .bat or CMD)",
+  "Open Nexa Count from the Desktop / Start Menu shortcut (no .bat or CMD)",
   "Create a survey → Copy videos into Highway Nexa → Run Auto Detect → Export CSV",
 ];
 
@@ -510,7 +510,7 @@ export const docsSections = [
   {
     title: "Installation",
     content:
-      "Download the Highway Nexa Traffic Analyzer installer from the Download page and run it. Open the Desktop shortcut — the app UI opens immediately; first-run engine setup runs in the background (may take several minutes online). No ZIP extract, no batch files, no CMD windows for clients.",
+      "Download the Nexa Count installer from the Download page and run it. Open the Desktop shortcut — the app UI opens immediately; first-run engine setup runs in the background (may take several minutes online). No ZIP extract, no batch files, no CMD windows for clients.",
   },
   {
     title: "First Survey Setup",

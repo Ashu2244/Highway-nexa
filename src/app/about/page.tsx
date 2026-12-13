@@ -8,7 +8,7 @@ const roadmap = [
   {
     title: "Electron Packaging",
     description:
-      "Single-click Traffic Analyzer installer with desktop shortcut and auto-start engine.",
+      "Single-click Nexa Count installer with desktop shortcut and auto-start engine.",
     icon: Cpu,
   },
   {
@@ -20,7 +20,7 @@ const roadmap = [
   {
     title: "Client Self-Serve Portal",
     description:
-      "Highway Nexa Vision portal for clients to upload dashcam surveys and track NHAI report delivery.",
+      "Nexa Inspect portal for clients to upload dashcam surveys and track NHAI report delivery.",
     icon: Cloud,
   },
 ];
@@ -62,9 +62,9 @@ export default function AboutPage() {
               Highway Incident Management
             </strong>{" "}
             (300-camera AID over existing IP feeds) to{" "}
-            <strong className="text-foreground">Highway Nexa Vision</strong> (dashcam
+            <strong className="text-foreground">Nexa Inspect</strong> (dashcam
             road defect reports) and{" "}
-            <strong className="text-foreground">Highway Nexa Traffic Analyzer</strong>{" "}
+            <strong className="text-foreground">Nexa Count</strong>{" "}
             (automated vehicle counts from DVR video).
           </p>
           <p className="mb-6 leading-relaxed text-muted">

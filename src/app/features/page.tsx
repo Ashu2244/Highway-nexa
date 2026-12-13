@@ -63,7 +63,7 @@ export default function FeaturesPage() {
       <section className="border-b border-border bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-            Highway Nexa Traffic Analyzer
+            Nexa Count
           </p>
           <h1 className="mb-4 text-4xl font-bold text-foreground sm:text-5xl">
             Features

@@ -23,8 +23,8 @@ export default function ContactPage() {
             Contact
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-muted">
-            Request a demo for Highway Incident Management or Highway Nexa Vision, or
-            get support for Traffic Analyzer.
+            Request a demo for Highway Incident Management or Nexa Inspect, or
+            get support for Nexa Count.
           </p>
         </div>
       </section>
@@ -124,8 +124,8 @@ export default function ContactPage() {
                       <option value="camera-install">Camera Installation</option>
                       <option value="security">Highway Security</option>
                       <option value="incident-mgmt">Highway Incident Management</option>
-                      <option value="vision">Highway Nexa Vision</option>
-                      <option value="traffic">Traffic Analyzer</option>
+                      <option value="vision">Nexa Inspect</option>
+                      <option value="traffic">Nexa Count</option>
                       <option value="enterprise">Enterprise License</option>
                       <option value="support">Technical Support</option>
                       <option value="other">Other</option>

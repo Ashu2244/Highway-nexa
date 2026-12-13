@@ -150,7 +150,7 @@ export default function AdminDashboard() {
   return (
     <div className="mx-auto max-w-7xl space-y-10 px-4 py-12 sm:px-6 lg:px-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-3xl font-bold text-foreground">Highway Nexa Traffic Analyzer — Metrics</h1>
+        <h1 className="text-3xl font-bold text-foreground">Nexa Count — Metrics</h1>
         <div className="flex items-center gap-3 text-sm text-muted">
           Updated {fmtDate(stats.generated)}
           <button onClick={() => load(url, password)} className="border border-border px-3 py-1 text-foreground">

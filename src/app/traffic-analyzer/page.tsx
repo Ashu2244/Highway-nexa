@@ -23,7 +23,7 @@ export default function TrafficAnalyzerPage() {
       <section className="relative min-h-[92vh] overflow-hidden">
         <Image
           src="/hero-highway-analyzer.png"
-          alt="Dual-direction highway with CCTV cameras and Highway Nexa Traffic Analyzer generating survey reports"
+          alt="Dual-direction highway with CCTV cameras and Nexa Count generating survey reports"
           fill
           priority
           className="object-cover object-center"
@@ -34,13 +34,13 @@ export default function TrafficAnalyzerPage() {
 
         <div className="relative mx-auto flex min-h-[92vh] max-w-7xl flex-col justify-center px-4 py-24 sm:px-6 lg:px-8">
           <p className="animate-fade-up mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-            Highway Nexa Traffic Analyzer · Product
+            Nexa Count · Product
           </p>
           <h1 className="animate-fade-up-delay mb-5 max-w-3xl text-4xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
             Automated Traffic Surveys from DVR Video
           </h1>
           <p className="animate-fade-up-delay-2 mb-10 max-w-xl text-lg text-muted sm:text-xl">
-            Dual-lane highway cameras feed Highway Nexa Traffic Analyzer — AI counts
+            Dual-lane highway cameras feed Nexa Count — AI counts
             vehicles and exports Highway Nexa-ready CSV reports.
           </p>
           <div className="animate-fade-up-delay-2 flex flex-col gap-4 sm:flex-row">
@@ -80,7 +80,7 @@ export default function TrafficAnalyzerPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-12 text-center">
             <h2 className="mb-4 text-3xl font-bold text-foreground">
-              Why survey teams choose Traffic Analyzer
+              Why survey teams choose Nexa Count
             </h2>
             <p className="mx-auto max-w-2xl text-muted">
               Replace hours of manual video review with automated detection and
@@ -217,7 +217,7 @@ export default function TrafficAnalyzerPage() {
           <p className="mt-8 text-center text-sm text-muted">
             Looking for road defect reports instead?{" "}
             <Link href="/vision" className="text-accent hover:underline">
-              See Highway Nexa Vision
+              See Nexa Inspect
             </Link>
           </p>
         </div>

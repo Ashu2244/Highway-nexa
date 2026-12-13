@@ -15,13 +15,13 @@ export default function DownloadPage() {
       <section className="border-b border-border bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
-            Highway Nexa Traffic Analyzer
+            Nexa Count
           </p>
           <h1 className="mb-4 text-4xl font-bold text-foreground sm:text-5xl">
             Download
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-muted">
-            Get Highway Nexa Traffic Analyzer for Windows — fully offline traffic
+            Get Nexa Count for Windows — fully offline traffic
             survey automation.
           </p>
         </div>
@@ -35,7 +35,7 @@ export default function DownloadPage() {
                 <Monitor className="h-8 w-8 text-accent" />
                 <div>
                   <h2 className="text-2xl font-bold text-foreground">
-                    Highway Nexa Traffic Analyzer {product.version}
+                    Nexa Count {product.version}
                   </h2>
                   <p className="text-muted">Windows Desktop Application</p>
                 </div>

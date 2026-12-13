@@ -1,4 +1,4 @@
-# Highway Nexa Traffic Analyzer Download
+# Nexa Count Download
 
 Installer is hosted on GitHub Releases.
 

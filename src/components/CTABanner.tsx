@@ -9,8 +9,8 @@ export default function CTABanner() {
           Ready to modernize your highway operations?
         </h2>
         <p className="mx-auto mb-8 max-w-2xl text-muted">
-          Request a Highway Incident Management demo, Highway Nexa Vision survey
-          walkthrough, or download Traffic Analyzer for Windows.
+          Request a Highway Incident Management demo, Nexa Inspect survey
+          walkthrough, or download Nexa Count for Windows.
         </p>
         <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
           <Link
@@ -26,7 +26,7 @@ export default function CTABanner() {
             className="inline-flex items-center gap-2 rounded-md border border-border px-6 py-3 font-semibold text-foreground transition-colors hover:bg-surface-raised"
           >
             <Download className="h-5 w-5" />
-            Download Traffic Analyzer
+            Download Nexa Count
           </Link>
         </div>
       </div>

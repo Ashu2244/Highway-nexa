@@ -5,16 +5,16 @@ Professional multi-product website for **Highway Nexa**.
 ## Products
 
 - **Highway Incident Management** — AID & camera management (`/highway-incident-management`)
-- **Highway Nexa Vision** — Road defect survey reports (`/vision`)
-- **Highway Nexa Traffic Analyzer** — ATCC from DVR video (`/traffic-analyzer`)
+- **Nexa Inspect** — Road defect survey reports (`/vision`)
+- **Nexa Count** — ATCC from DVR video (`/traffic-analyzer`)
 
 ## Pages
 
 - `/` — Company home
 - `/about` — Field + software story
 - `/contact` — Contact form
-- `/download` — Traffic Analyzer Windows download
-- `/docs` · `/features` — Traffic Analyzer docs
+- `/download` — Nexa Count Windows download
+- `/docs` · `/features` — Nexa Count docs
 
 ## Development
 

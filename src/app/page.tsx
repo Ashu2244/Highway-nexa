@@ -197,10 +197,10 @@ export default function HomePage() {
                     Incident Mgmt
                   </th>
                   <th className="px-3 py-3 font-semibold text-foreground">
-                    Nexa Vision
+                    Nexa Inspect
                   </th>
                   <th className="px-3 py-3 font-semibold text-foreground">
-                    Traffic Analyzer
+                    Nexa Count
                   </th>
                 </tr>
               </thead>
