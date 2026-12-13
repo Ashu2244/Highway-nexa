@@ -1,8 +1,9 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Target, Cpu, Cloud } from "lucide-react";
 import FeatureIcon from "@/components/FeatureIcon";
 import CTABanner from "@/components/CTABanner";
-import { company, products, fieldServices } from "@/lib/data";
+import { company, products, fieldServices, teamMembers } from "@/lib/data";
 
 const roadmap = [
   {
@@ -83,7 +84,52 @@ export default function AboutPage() {
             incident response. Reports that meet IRC, NHAI, and state PWD
             practice, delivered by people who have done the work on the ground.
           </p>
+        </div>
+      </section>
 
+      {/* Our Team */}
+      <section className="border-y border-border bg-surface py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 text-center">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+              About us
+            </p>
+            <h2 className="mb-4 text-3xl font-bold text-foreground">Our Team</h2>
+            <p className="mx-auto max-w-2xl text-muted">
+              The people behind Highway Nexa — sales, AI, and operations
+              delivering highway projects pan-India.
+            </p>
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {teamMembers.map((member) => (
+              <article
+                key={member.name}
+                className="overflow-hidden border border-border bg-surface-raised text-center"
+              >
+                <div className="relative aspect-square bg-surface">
+                  <Image
+                    src={member.image}
+                    alt={member.name}
+                    fill
+                    className="object-cover object-top"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  />
+                </div>
+                <div className="p-5">
+                  <h3 className="mb-2 text-lg font-bold text-foreground">
+                    {member.name}
+                  </h3>
+                  <div className="mx-auto mb-3 h-0.5 w-10 bg-accent" />
+                  <p className="text-sm text-muted">{member.role}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 sm:py-20">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <h2 className="mb-6 text-2xl font-bold text-foreground">
             Field services
           </h2>

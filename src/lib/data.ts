@@ -12,6 +12,29 @@ export const company = {
     "More than 10 years of hands-on experience in highway surveys, CCTV deployment, and security systems across India.",
 };
 
+export const teamMembers = [
+  {
+    name: "Amit Tiwari",
+    role: "Overseas Sales & Project Manager",
+    image: "/team/amit-tiwari.jpg",
+  },
+  {
+    name: "Arpit Tiwari",
+    role: "AI & Sales Manager",
+    image: "/team/arpit-tiwari.jpg",
+  },
+  {
+    name: "Ashutosh Upadhyay",
+    role: "AI Team Lead",
+    image: "/team/ashutosh-upadhyay.jpg",
+  },
+  {
+    name: "Ankit Tiwari",
+    role: "Operations Manager",
+    image: "/team/ankit-tiwari.jpg",
+  },
+];
+
 export const fieldServices = [
   {
     title: "On-site field surveys",
